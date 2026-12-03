@@ -1,0 +1,19 @@
+﻿case,name,expected,actual,ok,elapsed_s,notes
+1,Коротка спокійна поїздка,content; T101,content; T101,True,0.0008,
+2,Гірський маршрут,content; T201,content; T201,True,0.0002,
+3,Ліс і замки,content; T301,content; T301,True,0.0002,
+4,Без історії,fallback; T106,fallback; T106,True,0.0,
+5,Компонент недоступний,fallback; T106,fallback; T106,True,0.0001,
+6,Сторонній ID,fallback; T106,fallback; T106,True,0.0002,
+7,Немає кандидатів,empty; None,empty; None,True,0.0,
+8,Невідомий профіль,blocked; None,blocked; None,True,0.0,
+9,Відсів чотирьох непридатних поїздок,content; T101,content; T101,True,0.0002,
+10,Нечисловий скор,fallback; T106,fallback; T106,True,0.0001,
+11,Неповна відповідь,fallback; T106,fallback; T106,True,0.0001,
+12,Фільтр до 70 км,content; T103,content; T103,True,0.0002,
+13,Заперечення у тексті,review; None,review; None,True,0.0,"Negation is guarded, not understood automatically."
+14,Рядок замість числа,blocked; None,blocked; None,True,0.0,
+15,Дедлайн очікування,fallback; T106,fallback; T106,True,0.0504,Test budget 0.05 s; worker sleeps 0.25 s; permitted scheduling margin <0.20 s.
+16,Усі кандидати непридатні,empty; None,empty; None,True,0.0001,
+17,Явне виключення фестивалю,content; X102,content; X102,True,0.0004,
+18,Майбутні події не впливають,content; T101,content; T101,True,0.0004,

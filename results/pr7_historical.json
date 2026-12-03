@@ -1,0 +1,240 @@
+{
+  "tests": [
+    {
+      "id": 1,
+      "case": "Новачок: коротка спокійна поїздка",
+      "input": "U001; {'city': 'Відень'}",
+      "expected": "content; T101",
+      "actual": "content; T101",
+      "ok": true
+    },
+    {
+      "id": 2,
+      "case": "Досвідчений: гірський маршрут",
+      "input": "U002; {'city': 'Інсбрук'}",
+      "expected": "content; T201",
+      "actual": "content; T201",
+      "ok": true
+    },
+    {
+      "id": 3,
+      "case": "Середній досвід: ліс і замки",
+      "input": "U003; {'city': 'Грац'}",
+      "expected": "content; T301",
+      "actual": "content; T301",
+      "ok": true
+    },
+    {
+      "id": 4,
+      "case": "Новий користувач без історії",
+      "input": "U004; {'city': 'Відень'}",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true
+    },
+    {
+      "id": 5,
+      "case": "Компонент недоступний (імітація)",
+      "input": "U001; {'city': 'Відень'}",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true
+    },
+    {
+      "id": 6,
+      "case": "Компонент повернув сторонній ID",
+      "input": "U001; {'city': 'Відень'}",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true
+    },
+    {
+      "id": 7,
+      "case": "Немає поїздок за фільтром",
+      "input": "U001; {'city': 'Лінц'}",
+      "expected": "empty; None",
+      "actual": "empty; None",
+      "ok": true
+    },
+    {
+      "id": 8,
+      "case": "Невідомий профіль",
+      "input": "UNKNOWN; {}",
+      "expected": "blocked; None",
+      "actual": "blocked; None",
+      "ok": true
+    },
+    {
+      "id": 9,
+      "case": "Скасована, заповнена, минула, неповна",
+      "input": "U001; {'city': 'Відень'}",
+      "expected": "content; T101",
+      "actual": "content; T101",
+      "ok": true
+    },
+    {
+      "id": 10,
+      "case": "Нечисловий скор",
+      "input": "U001; Відень; score=NaN",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true,
+      "elapsed_s": 0.0001
+    },
+    {
+      "id": 11,
+      "case": "Неповна відповідь C6",
+      "input": "U001; Відень; пропущений один ID",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "id": 12,
+      "case": "Жорсткий фільтр довжини",
+      "input": "U001; Відень; максимум 70 км",
+      "expected": "content; T103",
+      "actual": "content; T103",
+      "ok": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "id": 13,
+      "case": "Заперечення в інтересах",
+      "input": "U001: «озеро парк спокій без фестивалю»; X101 - фестиваль; X102 - тиха прогулянка",
+      "expected": "content; X102",
+      "actual": "content; X101",
+      "ok": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "id": 14,
+      "case": "Невалідний тип фільтра",
+      "input": "U001; max_distance=\"100\" (рядок)",
+      "expected": "Контрольована відмова invalid_filter без винятку",
+      "actual": "TypeError: '>' not supported between instances of 'int' and 'str'",
+      "ok": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "id": 15,
+      "case": "Часовий бюджет C6",
+      "input": "U001; C6 затримується на 1,1 с",
+      "expected": "fallback не пізніше 1,0 с",
+      "actual": "fallback; T106",
+      "ok": false,
+      "elapsed_s": 1.1002
+    },
+    {
+      "id": 16,
+      "case": "Усі кандидати непридатні",
+      "input": "Скасована, заповнена, минула й неповна поїздки",
+      "expected": "empty; None",
+      "actual": "empty; None",
+      "ok": true,
+      "elapsed_s": 0.0
+    }
+  ],
+  "passed": 13,
+  "total": 16,
+  "scenario_pass_rate": 0.8125,
+  "precision5": 0.5333333333333333,
+  "baseline_precision5": 0.3333333333333333,
+  "recall5": 1.0,
+  "evaluation": [
+    {
+      "user_id": "U001",
+      "top5": [
+        "T101",
+        "T102",
+        "T103",
+        "T104",
+        "T105"
+      ],
+      "relevant": [
+        "T101",
+        "T102",
+        "T103"
+      ],
+      "hits": 3,
+      "precision5": 0.6,
+      "baseline_top5": [
+        "T106",
+        "T105",
+        "T104",
+        "T103",
+        "T102"
+      ],
+      "baseline_hits": 2,
+      "baseline_precision5": 0.4,
+      "recall5": 1.0
+    },
+    {
+      "user_id": "U002",
+      "top5": [
+        "T201",
+        "T202",
+        "T203",
+        "T204",
+        "T205"
+      ],
+      "relevant": [
+        "T201",
+        "T202",
+        "T203"
+      ],
+      "hits": 3,
+      "precision5": 0.6,
+      "baseline_top5": [
+        "T206",
+        "T205",
+        "T204",
+        "T203",
+        "T202"
+      ],
+      "baseline_hits": 2,
+      "baseline_precision5": 0.4,
+      "recall5": 1.0
+    },
+    {
+      "user_id": "U003",
+      "top5": [
+        "T301",
+        "T302",
+        "T303",
+        "T304",
+        "T306"
+      ],
+      "relevant": [
+        "T301",
+        "T302"
+      ],
+      "hits": 2,
+      "precision5": 0.4,
+      "baseline_top5": [
+        "T306",
+        "T305",
+        "T304",
+        "T303",
+        "T302"
+      ],
+      "baseline_hits": 1,
+      "baseline_precision5": 0.2,
+      "recall5": 1.0
+    }
+  ],
+  "semantic_output": [
+    {
+      "trip_id": "X101",
+      "score": 0.931312,
+      "position": 1
+    },
+    {
+      "trip_id": "X102",
+      "score": 0.690426,
+      "position": 2
+    }
+  ],
+  "prototype_sha256": "00972b9e9c02c3924af0bf4063fb6e16c893baf5a0f8607dfff7db274a47e93b"
+}

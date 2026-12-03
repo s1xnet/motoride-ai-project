@@ -1,0 +1,546 @@
+{
+  "PROFILES": [
+    {
+      "user_id": "U001",
+      "city": "Відень",
+      "experience": "Початковий",
+      "preferred_distance_km": 80,
+      "interests": "озеро парк спокій"
+    },
+    {
+      "user_id": "U002",
+      "city": "Інсбрук",
+      "experience": "Високий",
+      "preferred_distance_km": 220,
+      "interests": "гори перевал серпантин"
+    },
+    {
+      "user_id": "U003",
+      "city": "Грац",
+      "experience": "Середній",
+      "preferred_distance_km": 140,
+      "interests": "ліс замок пагорби"
+    },
+    {
+      "user_id": "U004",
+      "city": "Відень",
+      "experience": "Початковий",
+      "preferred_distance_km": 80,
+      "interests": "озеро парк"
+    }
+  ],
+  "TRIPS": [
+    {
+      "trip_id": "T101",
+      "organizer_id": "ORG-Відень",
+      "title": "озеро парк спокій",
+      "start_city": "Відень",
+      "start_at": "2026-12-10T12:00:00+00:00",
+      "distance_km": 80,
+      "duration_min": 112,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T102",
+      "organizer_id": "ORG-Відень",
+      "title": "парк озеро",
+      "start_city": "Відень",
+      "start_at": "2026-12-09T12:00:00+00:00",
+      "distance_km": 90,
+      "duration_min": 126,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T103",
+      "organizer_id": "ORG-Відень",
+      "title": "спокій парк",
+      "start_city": "Відень",
+      "start_at": "2026-12-08T12:00:00+00:00",
+      "distance_km": 65,
+      "duration_min": 91,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T104",
+      "organizer_id": "ORG-Відень",
+      "title": "ліс замок",
+      "start_city": "Відень",
+      "start_at": "2026-12-07T12:00:00+00:00",
+      "distance_km": 140,
+      "duration_min": 196,
+      "difficulty": "Середня",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T105",
+      "organizer_id": "ORG-Відень",
+      "title": "гори серпантин",
+      "start_city": "Відень",
+      "start_at": "2026-12-06T12:00:00+00:00",
+      "distance_km": 240,
+      "duration_min": 336,
+      "difficulty": "Висока",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T106",
+      "organizer_id": "ORG-Відень",
+      "title": "перевал гори",
+      "start_city": "Відень",
+      "start_at": "2026-12-05T12:00:00+00:00",
+      "distance_km": 270,
+      "duration_min": 378,
+      "difficulty": "Висока",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T201",
+      "organizer_id": "ORG-Інсбрук",
+      "title": "гори перевал серпантин",
+      "start_city": "Інсбрук",
+      "start_at": "2026-12-10T12:00:00+00:00",
+      "distance_km": 220,
+      "duration_min": 308,
+      "difficulty": "Висока",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T202",
+      "organizer_id": "ORG-Інсбрук",
+      "title": "перевал гори",
+      "start_city": "Інсбрук",
+      "start_at": "2026-12-09T12:00:00+00:00",
+      "distance_km": 235,
+      "duration_min": 329,
+      "difficulty": "Висока",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T203",
+      "organizer_id": "ORG-Інсбрук",
+      "title": "серпантин гори",
+      "start_city": "Інсбрук",
+      "start_at": "2026-12-08T12:00:00+00:00",
+      "distance_km": 200,
+      "duration_min": 280,
+      "difficulty": "Висока",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T204",
+      "organizer_id": "ORG-Інсбрук",
+      "title": "ліс замок",
+      "start_city": "Інсбрук",
+      "start_at": "2026-12-07T12:00:00+00:00",
+      "distance_km": 145,
+      "duration_min": 203,
+      "difficulty": "Середня",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T205",
+      "organizer_id": "ORG-Інсбрук",
+      "title": "озеро парк",
+      "start_city": "Інсбрук",
+      "start_at": "2026-12-06T12:00:00+00:00",
+      "distance_km": 85,
+      "duration_min": 119,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T206",
+      "organizer_id": "ORG-Інсбрук",
+      "title": "парк спокій",
+      "start_city": "Інсбрук",
+      "start_at": "2026-12-05T12:00:00+00:00",
+      "distance_km": 60,
+      "duration_min": 84,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T301",
+      "organizer_id": "ORG-Грац",
+      "title": "ліс замок пагорби",
+      "start_city": "Грац",
+      "start_at": "2026-12-10T12:00:00+00:00",
+      "distance_km": 140,
+      "duration_min": 196,
+      "difficulty": "Середня",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T302",
+      "organizer_id": "ORG-Грац",
+      "title": "замок пагорби",
+      "start_city": "Грац",
+      "start_at": "2026-12-09T12:00:00+00:00",
+      "distance_km": 155,
+      "duration_min": 217,
+      "difficulty": "Середня",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T303",
+      "organizer_id": "ORG-Грац",
+      "title": "ліс пагорби",
+      "start_city": "Грац",
+      "start_at": "2026-12-08T12:00:00+00:00",
+      "distance_km": 125,
+      "duration_min": 175,
+      "difficulty": "Середня",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T304",
+      "organizer_id": "ORG-Грац",
+      "title": "озеро парк",
+      "start_city": "Грац",
+      "start_at": "2026-12-07T12:00:00+00:00",
+      "distance_km": 80,
+      "duration_min": 112,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T305",
+      "organizer_id": "ORG-Грац",
+      "title": "перевал гори",
+      "start_city": "Грац",
+      "start_at": "2026-12-06T12:00:00+00:00",
+      "distance_km": 240,
+      "duration_min": 336,
+      "difficulty": "Висока",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T306",
+      "organizer_id": "ORG-Грац",
+      "title": "парк спокій",
+      "start_city": "Грац",
+      "start_at": "2026-12-05T12:00:00+00:00",
+      "distance_km": 60,
+      "duration_min": 84,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T901",
+      "organizer_id": "ORG-Відень",
+      "title": "озеро парк спокій",
+      "start_city": "Відень",
+      "start_at": "2026-12-05T12:00:00+00:00",
+      "distance_km": 80,
+      "duration_min": 112,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Скасована"
+    },
+    {
+      "trip_id": "T902",
+      "organizer_id": "ORG-Відень",
+      "title": "озеро парк спокій",
+      "start_city": "Відень",
+      "start_at": "2026-12-05T12:00:00+00:00",
+      "distance_km": 80,
+      "duration_min": 112,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 5,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T903",
+      "organizer_id": "ORG-Відень",
+      "title": "озеро парк спокій",
+      "start_city": "Відень",
+      "start_at": "2026-12-02T12:00:00+00:00",
+      "distance_km": 80,
+      "duration_min": 112,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "T904",
+      "organizer_id": "ORG-Відень",
+      "title": "озеро парк спокій",
+      "start_city": "Відень",
+      "start_at": "2026-12-05T12:00:00+00:00",
+      "distance_km": null,
+      "duration_min": null,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Відкрита"
+    },
+    {
+      "trip_id": "H001",
+      "organizer_id": "ORG-Відень",
+      "title": "озеро парк",
+      "start_city": "Відень",
+      "start_at": "2026-11-14T12:00:00+00:00",
+      "distance_km": 75,
+      "duration_min": 105,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Завершена"
+    },
+    {
+      "trip_id": "H002",
+      "organizer_id": "ORG-Відень",
+      "title": "парк спокій",
+      "start_city": "Відень",
+      "start_at": "2026-11-15T12:00:00+00:00",
+      "distance_km": 100,
+      "duration_min": 140,
+      "difficulty": "Низька",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Завершена"
+    },
+    {
+      "trip_id": "H003",
+      "organizer_id": "ORG-Інсбрук",
+      "title": "гори перевал",
+      "start_city": "Інсбрук",
+      "start_at": "2026-11-16T12:00:00+00:00",
+      "distance_km": 220,
+      "duration_min": 308,
+      "difficulty": "Висока",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Завершена"
+    },
+    {
+      "trip_id": "H004",
+      "organizer_id": "ORG-Інсбрук",
+      "title": "серпантин гори",
+      "start_city": "Інсбрук",
+      "start_at": "2026-11-17T12:00:00+00:00",
+      "distance_km": 250,
+      "duration_min": 350,
+      "difficulty": "Висока",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Завершена"
+    },
+    {
+      "trip_id": "H005",
+      "organizer_id": "ORG-Грац",
+      "title": "ліс замок",
+      "start_city": "Грац",
+      "start_at": "2026-11-18T12:00:00+00:00",
+      "distance_km": 140,
+      "duration_min": 196,
+      "difficulty": "Середня",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Завершена"
+    },
+    {
+      "trip_id": "H006",
+      "organizer_id": "ORG-Грац",
+      "title": "пагорби замок",
+      "start_city": "Грац",
+      "start_at": "2026-11-19T12:00:00+00:00",
+      "distance_km": 160,
+      "duration_min": 224,
+      "difficulty": "Середня",
+      "max_participants": 6,
+      "accepted_count": 2,
+      "status": "Завершена"
+    }
+  ],
+  "EVENTS": [
+    {
+      "event_id": "E01A",
+      "user_id": "U001",
+      "trip_id": "H001",
+      "event_type": "Участь",
+      "event_at": "2026-11-22T12:00:00+00:00",
+      "rating": null
+    },
+    {
+      "event_id": "E01B",
+      "user_id": "U001",
+      "trip_id": "H001",
+      "event_type": "Оцінка",
+      "event_at": "2026-11-22T13:00:00+00:00",
+      "rating": 5
+    },
+    {
+      "event_id": "E02A",
+      "user_id": "U001",
+      "trip_id": "H002",
+      "event_type": "Участь",
+      "event_at": "2026-11-23T12:00:00+00:00",
+      "rating": null
+    },
+    {
+      "event_id": "E02B",
+      "user_id": "U001",
+      "trip_id": "H002",
+      "event_type": "Оцінка",
+      "event_at": "2026-11-23T13:00:00+00:00",
+      "rating": 4
+    },
+    {
+      "event_id": "E03A",
+      "user_id": "U002",
+      "trip_id": "H003",
+      "event_type": "Участь",
+      "event_at": "2026-11-24T12:00:00+00:00",
+      "rating": null
+    },
+    {
+      "event_id": "E03B",
+      "user_id": "U002",
+      "trip_id": "H003",
+      "event_type": "Оцінка",
+      "event_at": "2026-11-24T13:00:00+00:00",
+      "rating": 5
+    },
+    {
+      "event_id": "E04A",
+      "user_id": "U002",
+      "trip_id": "H004",
+      "event_type": "Участь",
+      "event_at": "2026-11-25T12:00:00+00:00",
+      "rating": null
+    },
+    {
+      "event_id": "E04B",
+      "user_id": "U002",
+      "trip_id": "H004",
+      "event_type": "Оцінка",
+      "event_at": "2026-11-25T13:00:00+00:00",
+      "rating": 4
+    },
+    {
+      "event_id": "E05A",
+      "user_id": "U003",
+      "trip_id": "H005",
+      "event_type": "Участь",
+      "event_at": "2026-11-26T12:00:00+00:00",
+      "rating": null
+    },
+    {
+      "event_id": "E05B",
+      "user_id": "U003",
+      "trip_id": "H005",
+      "event_type": "Оцінка",
+      "event_at": "2026-11-26T13:00:00+00:00",
+      "rating": 5
+    },
+    {
+      "event_id": "E06A",
+      "user_id": "U003",
+      "trip_id": "H006",
+      "event_type": "Участь",
+      "event_at": "2026-11-27T12:00:00+00:00",
+      "rating": null
+    },
+    {
+      "event_id": "E06B",
+      "user_id": "U003",
+      "trip_id": "H006",
+      "event_type": "Оцінка",
+      "event_at": "2026-11-27T13:00:00+00:00",
+      "rating": 4
+    }
+  ],
+  "EVAL_APPLICATIONS": [
+    {
+      "application_id": "A001",
+      "user_id": "U001",
+      "trip_id": "T101",
+      "created_at": "2026-12-03T16:00:00+00:00"
+    },
+    {
+      "application_id": "A002",
+      "user_id": "U001",
+      "trip_id": "T102",
+      "created_at": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "application_id": "A003",
+      "user_id": "U001",
+      "trip_id": "T103",
+      "created_at": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "application_id": "A004",
+      "user_id": "U002",
+      "trip_id": "T201",
+      "created_at": "2026-12-03T19:00:00+00:00"
+    },
+    {
+      "application_id": "A005",
+      "user_id": "U002",
+      "trip_id": "T202",
+      "created_at": "2026-12-03T20:00:00+00:00"
+    },
+    {
+      "application_id": "A006",
+      "user_id": "U002",
+      "trip_id": "T203",
+      "created_at": "2026-12-03T21:00:00+00:00"
+    },
+    {
+      "application_id": "A007",
+      "user_id": "U003",
+      "trip_id": "T301",
+      "created_at": "2026-12-03T22:00:00+00:00"
+    },
+    {
+      "application_id": "A008",
+      "user_id": "U003",
+      "trip_id": "T302",
+      "created_at": "2026-12-03T23:00:00+00:00"
+    }
+  ]
+}

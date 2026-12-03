@@ -1,0 +1,227 @@
+{
+  "version": "content-v2-guarded",
+  "tests": [
+    {
+      "case": 1,
+      "name": "Коротка спокійна поїздка",
+      "expected": "content; T101",
+      "actual": "content; T101",
+      "ok": true,
+      "elapsed_s": 0.0008,
+      "notes": ""
+    },
+    {
+      "case": 2,
+      "name": "Гірський маршрут",
+      "expected": "content; T201",
+      "actual": "content; T201",
+      "ok": true,
+      "elapsed_s": 0.0002,
+      "notes": ""
+    },
+    {
+      "case": 3,
+      "name": "Ліс і замки",
+      "expected": "content; T301",
+      "actual": "content; T301",
+      "ok": true,
+      "elapsed_s": 0.0002,
+      "notes": ""
+    },
+    {
+      "case": 4,
+      "name": "Без історії",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true,
+      "elapsed_s": 0.0,
+      "notes": ""
+    },
+    {
+      "case": 5,
+      "name": "Компонент недоступний",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true,
+      "elapsed_s": 0.0001,
+      "notes": ""
+    },
+    {
+      "case": 6,
+      "name": "Сторонній ID",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true,
+      "elapsed_s": 0.0002,
+      "notes": ""
+    },
+    {
+      "case": 7,
+      "name": "Немає кандидатів",
+      "expected": "empty; None",
+      "actual": "empty; None",
+      "ok": true,
+      "elapsed_s": 0.0,
+      "notes": ""
+    },
+    {
+      "case": 8,
+      "name": "Невідомий профіль",
+      "expected": "blocked; None",
+      "actual": "blocked; None",
+      "ok": true,
+      "elapsed_s": 0.0,
+      "notes": ""
+    },
+    {
+      "case": 9,
+      "name": "Відсів чотирьох непридатних поїздок",
+      "expected": "content; T101",
+      "actual": "content; T101",
+      "ok": true,
+      "elapsed_s": 0.0002,
+      "notes": ""
+    },
+    {
+      "case": 10,
+      "name": "Нечисловий скор",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true,
+      "elapsed_s": 0.0001,
+      "notes": ""
+    },
+    {
+      "case": 11,
+      "name": "Неповна відповідь",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true,
+      "elapsed_s": 0.0001,
+      "notes": ""
+    },
+    {
+      "case": 12,
+      "name": "Фільтр до 70 км",
+      "expected": "content; T103",
+      "actual": "content; T103",
+      "ok": true,
+      "elapsed_s": 0.0002,
+      "notes": ""
+    },
+    {
+      "case": 13,
+      "name": "Заперечення у тексті",
+      "expected": "review; None",
+      "actual": "review; None",
+      "ok": true,
+      "elapsed_s": 0.0,
+      "notes": "Negation is guarded, not understood automatically."
+    },
+    {
+      "case": 14,
+      "name": "Рядок замість числа",
+      "expected": "blocked; None",
+      "actual": "blocked; None",
+      "ok": true,
+      "elapsed_s": 0.0,
+      "notes": ""
+    },
+    {
+      "case": 15,
+      "name": "Дедлайн очікування",
+      "expected": "fallback; T106",
+      "actual": "fallback; T106",
+      "ok": true,
+      "elapsed_s": 0.0504,
+      "notes": "Test budget 0.05 s; worker sleeps 0.25 s; permitted scheduling margin <0.20 s."
+    },
+    {
+      "case": 16,
+      "name": "Усі кандидати непридатні",
+      "expected": "empty; None",
+      "actual": "empty; None",
+      "ok": true,
+      "elapsed_s": 0.0001,
+      "notes": ""
+    },
+    {
+      "case": 17,
+      "name": "Явне виключення фестивалю",
+      "expected": "content; X102",
+      "actual": "content; X102",
+      "ok": true,
+      "elapsed_s": 0.0004,
+      "notes": ""
+    },
+    {
+      "case": 18,
+      "name": "Майбутні події не впливають",
+      "expected": "content; T101",
+      "actual": "content; T101",
+      "ok": true,
+      "elapsed_s": 0.0004,
+      "notes": ""
+    }
+  ],
+  "passed": 18,
+  "total": 18,
+  "evaluation": [
+    {
+      "user_id": "U001",
+      "top5": [
+        "T101",
+        "T102",
+        "T103",
+        "T104",
+        "T105"
+      ],
+      "relevant": [
+        "T101",
+        "T102",
+        "T103"
+      ],
+      "precision5": 0.6,
+      "recall5": 1.0,
+      "baseline_precision5": 0.4
+    },
+    {
+      "user_id": "U002",
+      "top5": [
+        "T201",
+        "T202",
+        "T203",
+        "T204",
+        "T205"
+      ],
+      "relevant": [
+        "T201",
+        "T202",
+        "T203"
+      ],
+      "precision5": 0.6,
+      "recall5": 1.0,
+      "baseline_precision5": 0.4
+    },
+    {
+      "user_id": "U003",
+      "top5": [
+        "T301",
+        "T302",
+        "T303",
+        "T304",
+        "T306"
+      ],
+      "relevant": [
+        "T301",
+        "T302"
+      ],
+      "precision5": 0.4,
+      "recall5": 1.0,
+      "baseline_precision5": 0.2
+    }
+  ],
+  "precision5": 0.5333333333333333,
+  "baseline_precision5": 0.3333333333333333,
+  "recall5": 1.0
+}
